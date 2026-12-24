@@ -23,7 +23,7 @@ class Reader{
       <button data-a="zout" title="Zoom out (⌘−)">−</button><button data-a="z100" class="zl" title="Actual size">100%</button><button data-a="zin" title="Zoom in (⌘+ or pinch)">+</button>
       <button data-a="fitw" title="Fit width (⌘0)">↔</button><button data-a="fitp" title="Fit whole page">⤢</button><button data-a="spread" title="Two-page spread">⧉</button>
       <span class="title"></span>
-      <button class="sw" data-t="day" style="background:#fff" title="Day"></button><button class="sw" data-t="sepia" style="background:#f1e4c8" title="Sepia"></button><button class="sw" data-t="night" style="background:#1d1d20" title="Night (smart dark: colours preserved)"></button>
+      <button class="sw" data-t="day" style="background:#fff" title="Day"></button><button class="sw" data-t="sepia" style="background:#f1e7d4" title="Sepia"></button><button class="sw" data-t="night" style="background:#1d1d20" title="Night (smart dark: colours preserved)"></button>
       <span class="sep"></span>
       <button data-a="find" title="Search in document (⌘F)">⌕</button><button data-a="open" title="Open a PDF from your computer (or drag &amp; drop)">⇪</button><button data-a="fs" title="Full screen">⛶</button>
       <input type="file" accept="application/pdf,.pdf" hidden>
