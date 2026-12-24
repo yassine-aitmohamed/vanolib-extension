@@ -8,30 +8,22 @@ Click a citation and see the reference instantly, and even the exact lemma it po
 
 ---
 
-## What's new in 1.9
+## What it does
 
 - **Figures and tables on demand.** Click "Figure 3", "Fig. 3" or "Table 2" in the text, even without a link, or hover a link to a figure: the figure or table appears with its caption, without leaving your place. It works on one and two columns, and in Overleaf's preview.
 - **More ways to annotate.** Write text directly on the page (T), strike through a selection, cycle colours with C or pick your own, and clear all annotations of a PDF in one click (undo brings them back).
 - **Export and import annotations.** One file holds the highlights, drawings, texts and comments of all your PDFs. Importing adds them back, on another computer too, without overwriting anything.
 - **Cite in five styles.** In a verified reference card, **Cite** gives BibTeX, AMS, APA, MLA or Chicago, copied in one click.
 - **More reliable references.** Two-column articles with LaTeX's narrow column gap are read correctly again, and a label cut at the edge of its link (`Se1` for `Se19`) is completed to the whole word, in the reader and in Overleaf. Citations are always matched to the entry printed in the current PDF.
-
-## What's new in 1.8
-
 - **Overleaf.** A **VanoLib** button appears next to "Download PDF" in Overleaf. It opens the compiled PDF in VanoLib Reader, and that tab reloads at the same place after each compile.
 - **Cards inside Overleaf's preview.** Click a citation such as `[May25, Lemma 2.1]` and the reference card opens right there, with the exact statement. Click a link to a theorem, lemma, proposition or equation of your own paper and you see its statement without leaving the place you are reading, with **Go there** to jump. Sections and pages still jump as usual, and Alt-click keeps Overleaf's own behaviour. The project needs `hyperref`.
 - **The arXiv version when the journal is not free.** When a cited paper is behind a paywall, its statement is read from its arXiv version, found through OpenAlex, Semantic Scholar or the arXiv search and checked against the title and the first author. When the journal PDF is free, it is read first, since it is the version you cite. The card says which version it used.
-
-## What's new in 1.7
-
 - **The exact statement behind a citation.** Click `[May25, Lemma 2.1]` and the card shows Lemma 2.1 itself, cut from the cited paper's own PDF (arXiv or open access), with its page number. Formulas look exactly as in the paper. It works for theorems, lemmas, propositions, corollaries, definitions, remarks and examples, abbreviations such as `Thm. 3.4`, lettered results such as `Theorem A`, equations `(2.4)` and sections `§3.1`, and also when the citation wraps to the next line. Click the statement, or **Open at page …**, to read the cited paper at that very place.
 - **Honest when it cannot.** If the paper has no open-access PDF, if the paper numbers the result differently (it calls it "Lemma 2.1" when you cited "Theorem 2.1"), or if the statement is read from the arXiv version of a published paper, the card says so.
 
 <p align="center"><img src="docs/statement-card.jpg" alt="A citation card showing the statement of Theorem 3.1 from the cited paper" width="720"></p>
 
-Also since 1.0: **verified references** (each entry is checked against Crossref and arXiv, marked ✓ Verified or ≈ Probable match), a **Research panel** (the paper, papers citing it, related papers, verified references, one-click .bib export), **previews** of theorem and equation links on hover, and **full-text search** across the PDFs of your reading list.
-
-Earlier versions are still available on the [releases page](https://github.com/yassine-aitmohamed/vanolib-extension/releases).
+Also: **verified references** (each entry is checked against Crossref and arXiv, marked ✓ Verified or ≈ Probable match), a **Research panel** (the paper, papers citing it, related papers, verified references, one-click .bib export), **previews** of theorem and equation links on hover, and **full-text search** across the PDFs of your reading list.
 
 ## Why VanoLib Reader
 
